@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; background:#f6f8fb; margin:0; padding:20px; }
+.container { max-width:1100px; margin:0 auto; }
+h1 { text-align:center; margin-bottom:20px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); gap:16px; }
+.card { background:white; padding:16px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.05); }
+.form { display:flex; flex-direction:column; gap:8px; }
+.form input, .form select { padding:8px; border-radius:6px; border:1px solid #ddd; }
+.form button { padding:10px; border-radius:6px; border:0; background:#007bff; color:white; cursor:pointer; }
+.form button.danger { background:#dc3545; }
+.donor-list { display:flex; flex-direction:column; gap:8px; margin-top:8px; }
+.donor { display:flex; justify-content:space-between; align-items:center; padding:8px; border:1px solid #eee; border-radius:6px; cursor:default; }
+.donor .donor-info { cursor:pointer; }
+.search { padding:8px; margin-bottom:8px; border-radius:6px; border:1px solid #ccc; width:100%; }
+.meta { font-size:12px; color:#555; }
+button.danger { background:#e74c3c; color:white; border:0; padding:6px 8px; border-radius:6px; cursor:pointer; }
